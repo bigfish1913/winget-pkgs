@@ -12,6 +12,6 @@ Installers:
   - RelativeFilePath: rpi.exe
     PortableCommandAlias: rpi
   InstallerUrl: https://github.com/bigfish1913/pi-rust/releases/download/v1.0.0/rpi-v1.0.0-x86_64-pc-windows-msvc.zip
-  InstallerSha256: D954B776AAD103AF7AE32B9FB39AB04B8255C2724A7AFAC95D0F038334A48863
+  InstallerSha256: 2C30479B09B94148D55CC10B4D5C2DC9BB25DF54589C01E3DE7DB679236268A3
 ManifestType: installer
 ManifestVersion: 1.12.0
