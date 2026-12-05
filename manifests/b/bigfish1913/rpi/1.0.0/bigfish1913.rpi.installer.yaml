@@ -1,0 +1,17 @@
+# Created by hand for rpi; see packaging/README.md in bigfish1913/pi-rust
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: bigfish1913.rpi
+PackageVersion: 1.0.0
+InstallerType: zip
+NestedInstallerType: portable
+ReleaseDate: 2026-12-05
+Installers:
+- Architecture: x64
+  NestedInstallerFiles:
+  - RelativeFilePath: rpi.exe
+    PortableCommandAlias: rpi
+  InstallerUrl: https://github.com/bigfish1913/pi-rust/releases/download/v1.0.0/rpi-v1.0.0-x86_64-pc-windows-msvc.zip
+  InstallerSha256: D954B776AAD103AF7AE32B9FB39AB04B8255C2724A7AFAC95D0F038334A48863
+ManifestType: installer
+ManifestVersion: 1.12.0
